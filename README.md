@@ -42,12 +42,12 @@ The marks over a matched mI (`dvReph.amI`, `dvAnusvara.amI`, `dvReph_Anusvara.am
 
 ## Italic: the Berthold rules
 
-The italic was ITF's 10° skew of the roman. 114 of its drawn Latin glyphs are now corrected by `toolchain/berthold_italic.py`, from rules measured on Berthold's Avant Garde BQ (1992) obliques, the reference for this design:
+The italic was ITF's 10° skew of the roman. Its 181 drawn Latin glyphs are now corrected by `toolchain/berthold_italic.py`, from rules measured on Berthold's Avant Garde BQ (1992) obliques, the reference for this design:
 
 - Straight parts (stems, spurs, diagonals) take the plain 10° shear.
 - Round parts take a smaller shear (42% of the angle), a rigid turn forward (29%), and 3.5% more height, so they lean less than the stems and keep an even stroke.
-- Where a bowl meets a stem at a corner, the turned bowl's curve continues past the stem and is cut where it meets the sheared stem line, so the join slides along the stem. A smooth join (the g's tail out of its stem) eases from the stem's move instead.
+- Where a bowl meets a stem at a corner, the turned bowl's curve continues past the stem and is cut where it meets the sheared stem line, so the join slides along the stem, or along the seam where an overlapping arch sits inside its stem (n, m, h). It never runs on along an exposed cut, a stroke's visible end such as a paren's tip. A smooth join (the g's tail out of its stem) eases from the stem's move instead.
 - Level bars and cuts follow their round and are re-levelled; other cuts take the shear only.
 - Which parts are round and which straight comes from wordmarktools' `wmparts` parts reader, read once on the Medium master and applied to every master, with its serif reader off (Poppins has no serifs).
 
-Only path points move: every anchor, component, and advance width is as it was, and the node structure is unchanged, so the masters still interpolate. The other 67 drawn glyphs were corrected by hand in ITF's italic (o, O, s, S, r, the figures 0 1 2 7, and others) and are left as ITF drew them for now. Against Google Fonts 4.004 the italic still shapes to the same glyphs with the same widths in all nine styles.
+Only path points move: every anchor, component, and advance width is as it was, and the node structure is unchanged, so the masters still interpolate. 67 of these glyphs had been corrected by hand in ITF's italic (o, O, s, S, r, the figures 0 1 2 7, and others), some with their own widths; the rules replace their drawing but keep those widths. The Devanagari is still ITF's skew. Against Google Fonts 4.004 the italic still shapes to the same glyphs with the same widths in all nine styles.

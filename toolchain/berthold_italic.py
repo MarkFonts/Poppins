@@ -272,7 +272,27 @@ def thickness(cs, polys, ci, i):
     return d, n
 
 
-def italic(g, angle, y0, xh, stem, weights=None):
+def cut_lines(contours, stem):
+    """(contour, node, node) for every EXPOSED cut: a stroke's visible end (the paren's tips). A round never runs on
+    along one. A cut buried in another contour's ink is an overlap seam (the n's arch inside its stem) and is a join,
+    so the run-on may meet it there."""
+    P = Parts(contours, slant=0.0, stem=stem); ol = P.ol
+    offs = []; t = 0
+    for c in contours: offs.append(t); t += len(c["nodes"])
+    loc = lambda gi: max((ci, gi - o) for ci, o in enumerate(offs) if gi >= o)
+    out = set()
+    for wi, w_ in enumerate(ol.walls):
+        if P.kind.get(wi) != "cut": continue
+        for k in w_:
+            (ca, a), (cb, b) = loc(ol.segs[k].gi), loc(ol.segs[k].gj)
+            mid = [(contours[ca]["nodes"][a][j] + contours[cb]["nodes"][b][j]) / 2 for j in (0, 1)]
+            others = flatten([c for ci, c in enumerate(contours) if ci != ca])
+            if others and winding(others, mid) != 0: continue      # buried in other ink: a seam, not an end
+            out |= {(ca, a, b), (ca, b, a)}
+    return out
+
+
+def italic(g, angle, y0, xh, stem, weights=None, cuts=None):
     K = math.tan(math.radians(angle))
     cs = [dict(c, nodes=[list(q) for q in c["nodes"]]) for c in g["contours"]]
     roman_polys = flatten(g["contours"])
@@ -307,7 +327,9 @@ def italic(g, angle, y0, xh, stem, weights=None):
                 if weight[ci][join] != 0.0 or weight[ci][far] == 0.0: continue
                 if continues(g["contours"][ci], join): continue   # a smooth join continues the stroke (g's tail): never cut
                 # the straight leaving the join on the other side
-                nxt = [(b2, o2, a2) for b2, o2, a2 in segs_ if not o2 and (a2 == join or b2 == join)]
+                # ... never along an exposed cut: that is the stroke's end, not a stem (the paren's tips)
+                nxt = [(b2, o2, a2) for b2, o2, a2 in segs_ if not o2 and (a2 == join or b2 == join)
+                       and (cuts is None or (ci, b2, a2) not in cuts)]
                 if not nxt: continue
                 b2, _, a2 = nxt[0]; other = b2 if a2 == join else a2
                 la, lb = plain(RN[join]), plain(RN[other])
