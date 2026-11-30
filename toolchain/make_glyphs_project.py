@@ -182,16 +182,23 @@ def add_features(font, italic):
             code = "lookup pres_ligatures;\nlookup mI_{};\n".format(default)
         font.features.append(GSFeature(tag, code))
 
+    # The marks over a matched mI (dvReph.amI ...) are placed per style too: one mark-to-base lookup each.
+    marks = []
+    for name in names:
+        lines = list(open("features/mI/{}-marks.fea".format(name)))
+        marks.append("".join(l for l in lines if l.startswith("markClass ")))
+        rules = [l for l in lines if l.startswith("pos ")]
+        marks.append("lookup mI_marks_{} {{\n{}}} mI_marks_{};\n".format(name, "".join("  " + r for r in rules), name))
+    prefix("Marks over the matched mI", "\n".join(marks))
+
     bands = [100] + [(a + b) / 2 for a, b in zip(WEIGHTS, WEIGHTS[1:])] + [900]
     variations = []
     for i, name in enumerate(names):
-        if name == default:
-            continue
-        variations.append(
-            "conditionset weight_{0} {{\n  wght {1:g} {2:g};\n}} weight_{0};\n\n"
-            "variation pres weight_{0} {{\n  lookup mI_{0};\n}} pres;\n".format(name, bands[i], bands[i + 1])
-        )
-    prefix("mI variant matching across the weight axis", "\n".join(variations))
+        variations.append("conditionset weight_{0} {{\n  wght {1:g} {2:g};\n}} weight_{0};\n".format(name, bands[i], bands[i + 1]))
+        if name != default:
+            variations.append("variation pres weight_{0} {{\n  lookup mI_{0};\n}} pres;\n".format(name))
+        variations.append("variation abvm weight_{0} {{\n  lookup mI_marks_{0};\n}} abvm;\n".format(name))
+    prefix("mI matching and its marks across the weight axis", "\n".join(variations))
 
 
 def build(style_suffix, ufo_dir, out_path):
