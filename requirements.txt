@@ -1,0 +1,6 @@
+fontc==2.0.1
+glyphsLib
+ufoLib2
+fonttools
+uharfbuzz
+skia-pathops

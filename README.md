@@ -8,6 +8,32 @@ The Poppins family includes 9 upright weights, from Thin through Black with 9 co
 
 Poppins was designed and produced in-house at Indian Type Foundry (ITF) between 2013 and 2016 by Jonny Pinhorn, Ninad Kale, Shiva Nallaperumal, Michelle Parmar, Rahul Gajjar, & Liang Hai.
 
-## Dependencies
+## Sources
 
-(To be specified.)
+`sources/Poppins.glyphs` and `sources/Poppins-Italic.glyphs` are the sources: Glyphs 3 files with three masters each (Thin, Medium, Black) on a Weight axis, and the nine named weights from Thin (100) to Black (900). Each holds everything the fonts need: Latin, Devanagari, the glyph order and production names, and the OpenType features.
+
+They were made from the 2020 hindkit build inputs by `toolchain/make_glyphs_project.py` (one-time; its docstring lists what it merged). The old sources stay in `masters/` and `resources/`, and the old build script in `build-GoogleFonts.py`. The Devanagari Medium masters, which only existed as UFOs made by hand for the 2020 build, came from `masters/masters-in-ufo.zip` on the upstream `develop` branch.
+
+`features/GoogleFonts/GSUB.fea` is the hand-written feature code. What hindkit generated at build time was read back out of the Google Fonts 4.004 TTFs by `toolchain/extract_mI_matches.py`: three glyph classes (`features/classes.fea`), and the mI variant matching for each of the 18 styles (`features/mI/`). The matching depends on the glyph widths, so it changes with weight: the variable fonts carry all nine per style as feature variations, each over the weights nearest its static.
+
+## Building
+
+Requires Python 3.10 or newer.
+
+```sh
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+./build.sh
+```
+
+`build.sh` compiles `fonts/variable/Poppins[wght].ttf` and `Poppins-Italic[wght].ttf` with [fontc](https://github.com/googlefonts/fontc).
+
+### Against Google Fonts 4.004
+
+`toolchain/compare_to_gf.py` sets the variable fonts to each named weight and compares them with the 18 static fonts Google Fonts serves (4.004). Over the 19,417-string Devanagari and Latin corpus from the Hind port:
+
+- Every style shapes to the same glyphs. The glyph set, cmap, and advance widths match (a few widths differ by 1 unit at the in-between weights).
+- At Thin, Medium, and Black, the only position differences are 199 strings with reph or anusvara over a matched mI (`dvReph.amI`, `dvAnusvara.amI`, `dvReph_Anusvara.amI`): 4.004 moves them onto the mI variant's hook, this build doesn't yet. hindkit generated those positions per style.
+- At the in-between weights, marks also differ by 1 unit where the anchors interpolate.
+
+`ampersand.ss03` in Thin has node 7 moved by one unit: as drawn, fontc and fontmake both lose one of the two line segments of its spike in Thin only, and the glyph doesn't interpolate.

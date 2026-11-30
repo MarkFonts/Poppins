@@ -1,0 +1,25 @@
+# mI variant matching of Poppins ExtraLightItalic 4.004, as hindkit generated it.
+sub dvmI' [dvNGA dvTTA dvTTHA dvDDA dvDDHA dvRA dvDDxA dvDDHxA dvRxA dvNG_RA dvTT_RA dvTTH_RA dvDD_RA dvDDH_RA dvTT_TTA dvTT_TTHA dvTT_VA dvTTH_TTHA dvTTH_VA dvDD_DDA dvDD_VA dvDDH_DDHA dvDDH_VA dvD_DA dvD_BA dvD_B_RA dvD_VA] by dvmI.a01;
+sub dvmI' [dvDA dvPA dvPHA dvSSA dvHA dvPHxA dvD_RA dvP_RA dvPH_RA dvSS_RA dvH_RA dvPHx_RA dvDD_DDHA dvD_GA dvD_G_RA dvH_VA] by dvmI.a02;
+sub dvmI' [dvKA dvTA dvBA dvVA dvKxA dvK_RA dvT_RA dvB_RA dvV_RA dvKx_RA dvD_YA dvH_NNA] by dvmI.a03;
+sub dvmI' [dvGA dvGHA dvCA dvCHA dvTHA dvDHA dvYA dvGxA dvG_RA dvGH_RA dvC_RA dvCH_RA dvTH_RA dvDH_RA dvY_RA dvGx_RA dvK_TA dvT_TA dvEyelash_HA dvH_LA] by dvmI.a04;
+sub dvmI' [dvNYA dvNA dvBHA dvMA dvLA dvSHA dvK_SSA dvJ_NYA dvN_RA dvBH_RA dvM_RA dvL_RA dvSH_RA dvD_MA dvSH_CA dvSH_VA] by dvmI.a05;
+sub dvmI' [dvJA dvJHA dvNNA dvSA dvLLA dvJxA dvJ_RA dvNY_RA dvNN_RA dvS_RA dvLL_RA dvJx_RA] by dvmI.a06;
+sub dvmI' [dvJH_RA dvD_GHA dvD_DHA dvP_TTHA dvEyelash_YA dvSS_TTHA dvSS_TTH_RA dvH_YA] by dvmI.a07;
+sub dvmI' [dvKHA dvKHxA dvKH_RA dvKHx_RA dvP_TTA dvSS_TTA dvSS_TT_RA dvSS_TT_VA] by dvmI.a08;
+sub dvmI' [dvG_DA dvNN_TTHA dvT_PA dvT_P_RA dvT_PHA dvP_PHA dvV_HA dvSS_PHA] by dvmI.a09;
+sub dvmI' [dvT_KA dvT_K_RA dvN_TTA dvN_DDA dvP_TA dvP_PA dvP_VA dvB_DA dvSS_KA dvSS_K_RA dvSS_PA dvSS_P_RA dvSS_SSA] by dvmI.a10;
+sub dvmI' [dvG_DHA dvG_BA dvG_VA dvJ_TTA dvJ_DDA dvNN_TTA dvNN_DDA dvT_T_VA dvT_VA dvN_DA dvN_D_RA dvN_D_VA dvN_PHA dvN_PH_RA dvN_HA dvP_MA dvP_YA dvM_DA dvM_HA dvSH_TTA dvSS_VA dvS_TTA] by dvmI.a11;
+sub dvmI' [dvG_GA dvG_GHA dvG_BHA dvG_YA dvG_R_YA dvC_CA dvJ_DA dvDD_YA dvNN_DDHA dvT_T_YA dvT_THA dvT_NA dvT_MA dvT_YA dvT_LA dvDH_VA dvN_KA dvN_T_RA dvN_PA dvN_P_RA dvP_NA dvP_LA dvB_TA dvB_DHA dvB_BA dvB_VA dvM_TA dvM_PA dvM_P_RA dvV_YA dvV_VA dvSH_KA dvSH_KxA dvSS_MA dvSS_YA dvS_DA] by dvmI.a12;
+sub dvmI' [dvK_SS_VA dvG_NA dvG_MA dvG_LA dvG_SA dvGH_YA dvC_CHA dvC_CH_VA dvC_YA dvJ_KA dvNN_VA dvT_K_SSA dvT_R_YA dvTH_VA dvDH_YA dvN_CA dvN_TA dvN_DHA dvN_DH_RA dvN_VA dvP_SA dvB_BHA dvB_YA dvB_LA dvBH_YA dvBH_R_YA dvBH_VA dvM_BA dvM_B_RA dvM_VA dvY_YA dvL_TTHA dvV_NA dvV_LA dvSH_TA dvSS_NNA dvS_KA dvS_K_RA dvS_T_RA dvS_PA dvS_P_RA dvS_PHA dvS_BA dvS_VA dvH_NA dvH_MA] by dvmI.a13;
+sub dvmI' [dvK_SS_MA dvK_SS_YA dvG_JA dvG_NNA dvGH_NA dvGH_MA dvC_NA dvC_MA dvJ_TA dvJ_BA dvJ_VA dvNY_CA dvTT_YA dvTTH_YA dvDDH_YA dvNN_YA dvT_SA dvTH_YA dvDH_NA dvDH_MA dvN_CHA dvN_THA dvN_BHA dvN_YA dvB_JA dvB_JxA dvB_NA dvB_BH_RA dvB_SHA dvB_SA dvBH_LA dvM_NA dvM_BHA dvM_BH_RA dvM_MA dvM_YA dvM_LA dvY_NA dvL_TTA dvL_DDA dvL_HA dvSH_NA dvSH_YA dvS_TA dvS_THA dvS_YA] by dvmI.a14;
+sub dvmI' [dvJ_J_NYA dvJ_NY_YA dvJ_NA dvJ_MA dvJ_YA dvJx_YA dvJH_YA dvNY_CHA dvNN_MA dvTH_NA dvN_NA dvN_MA dvN_SA dvB_JHA dvBH_NA dvM_SHA dvM_SA dvL_DDHA dvL_DA dvL_D_RA dvL_PA dvL_PHA dvSH_CHA dvSH_MA dvSH_LA dvSH_SHA dvS_NA dvS_MA dvS_LA] by dvmI.a15;
+sub dvmI' [dvK_TTA dvKH_TA dvKHx_TA dvKH_VA dvKHx_VA dvCH_YA dvCH_R_YA dvJH_NA dvJH_MA dvNY_SHA dvT_KHA dvT_KH_RA dvD_NA dvD_BHA dvPH_TTA dvPH_PHA dvPHx_PHxA dvL_KA dvL_TA dvL_VA dvS_JA dvS_SA] by dvmI.a16;
+sub dvmI' [dvK_CA dvK_DA dvK_PA dvK_P_RA dvK_PHA dvKx_PHA dvKx_PHxA dvKH_YA dvKHx_YA dvJ_JA dvJx_JxA dvJ_JHA dvNY_JA dvNN_NNA dvPH_PA dvL_GA dvL_THA dvL_BA dvL_YA] by dvmI.a17;
+sub dvmI' [dvK_KA dvKx_KxA dvKx_TA dvK_VA dvKH_NA dvKH_MA dvKHx_MA dvKH_SHA dvKHx_SHA dvPH_TA dvPHx_TA dvL_BHA dvL_MA dvL_LA dvS_KHA] by dvmI.a18;
+sub dvmI' [dvK_T_RA dvK_THA dvKx_BA dvK_YA dvKHx_SA dvT_P_LA dvP_T_YA dvPH_YA dvPH_LA dvL_JA dvL_JxA dvL_SA] by dvmI.a19;
+sub dvmI' [dvK_NA dvK_MA dvKx_MA dvK_LA dvK_SHA dvG_DH_VA dvPH_NA dvPH_SHA dvB_DH_VA dvLL_YA] by dvmI.a20;
+sub dvmI' [dvK_JA dvK_NNA dvK_SA dvKH_KHA dvG_DH_YA dvG_BH_YA dvT_N_YA dvT_M_YA dvT_S_VA dvN_T_YA dvN_DH_VA dvN_S_TTA dvPH_JA dvPHx_JxA dvPHx_SA dvL_KHA dvSS_NN_YA dvSS_M_YA dvS_T_VA] by dvmI.a21;
+sub dvmI' [dvG_N_YA dvT_S_YA dvN_TH_VA dvN_DH_YA dvN_BH_VA dvM_B_YA dvM_BH_YA dvM_BH_VA dvSS_TT_YA dvSS_TTH_YA dvS_T_YA] by dvmI.a22;
+sub dvmI' [dvK_KHA dvK_SS_M_YA dvT_S_NA dvDH_N_YA dvN_T_SA dvN_TH_YA dvN_BH_YA dvB_J_YA] by dvmI.a23;
+sub dvmI' [dvK_T_YA dvK_T_VA dvK_V_YA dvK_S_TTA dvK_S_DDA dvK_S_TA dvK_S_P_RA dvJ_J_YA dvJ_J_VA dvT_K_YA dvT_K_VA dvN_N_YA dvN_M_YA dvN_S_YA dvB_L_YA dvL_TH_YA dvL_V_DDA dvS_K_VA dvS_TH_YA dvS_M_YA] by dvmI.a24;

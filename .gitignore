@@ -4,3 +4,8 @@
 *(Autosaved).glyphs
 
 intermediates/
+
+.venv/
+build/
+fonts/
+__pycache__/
